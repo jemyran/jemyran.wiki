@@ -1,6 +1,3 @@
-**Con số chủ đạo (Thần số học) là gì ? Cách tính và ý nghĩa**
-=============================================================
-
 _Con số chủ đạo thần số học là một chỉ số quan trọng, ý nghĩa nhất trong các chỉ số thần học. Thông qua chỉ số này sẽ khám phá được nhiều điều bí ẩn trong con người._
 
 _Trong thần số học có rất nhiều các chỉ số khác nhau trong đó con **[số chủ đạo](https://www.scoop.it/topic/than-so-hoc-by-nhansovietnam/p/4146018708/2023/07/28/tim-hieu-cac-con-so-chu-ao-va-anh-huong-cua-chung-trong-cuoc-song)** là một trong những chỉ số quan trọng và có ý nghĩa to lớn trong việc khám phá cuộc sống, tiềm ẩn của mỗi con người. Vậy,để hiểu chi tiết về con số này, cách tính, ý nghĩa bạn có thể tham khảo bài viết của Nhân Số Việt Nam sau đây._
